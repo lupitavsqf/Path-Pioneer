@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    f1388739-612b-4e2d-9c63-51d087c27184: 5dbb957d-9a58-a410-0c79-f5ccfd79d6b6/ea0c5177faf6ac604c6979cc1360688d/Data/check_default.png
+  Assets:
+    - !<FileTexture/f1388739-612b-4e2d-9c63-51d087c27184>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 128
+        Height: 128
+  SourceHash: ea0c5177faf6ac604c6979cc1360688d
+  FileHash: e35edac8ac4e145fdb6ce905a8ada8f4
+  NativePackageItems:
+    []

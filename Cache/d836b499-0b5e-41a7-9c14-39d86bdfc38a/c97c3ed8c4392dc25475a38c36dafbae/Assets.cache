@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    100baa8d-54d1-4071-a034-8531e4e510ef: d836b499-0b5e-41a7-9c14-39d86bdfc38a/c97c3ed8c4392dc25475a38c36dafbae/Data/package_dependencies.json
+  Assets:
+    - !<JsonAsset/100baa8d-54d1-4071-a034-8531e4e510ef>
+      PackagePath: ""
+  SourceHash: c97c3ed8c4392dc25475a38c36dafbae
+  FileHash: f3f44c26732930c3ccdc92993e495ff4
+  NativePackageItems:
+    []
